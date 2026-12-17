@@ -31,8 +31,8 @@
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
 <a href="https://www.wireshark.org/" target="_blank"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" height="42" alt="Wireshark"/></a>
 <a href="https://ghidra-sre.org/" target="_blank"><img src="https://github.com/NationalSecurityAgency/ghidra/raw/refs/heads/master/GhidraDocs/images/GHIDRA_1.png" alt="Ghidra" width="42" height="42"/></a>
-<a href="https://x64dbg.com/" target="_blank"><img src="https://img.shields.io/badge/x64dbg-333333?style=for-the-badge" alt="x64dbg"/></a>
-<a href="https://www.metasploit.com/" target="_blank"><img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/></a>
+<a href="https://x64dbg.com/" target="_blank"><img src="https://github.com/x64dbg/x64dbg/raw/development/src/bug_black.png" width="42" height="42" alt="x64dbg"/></a>
+<a href="https://www.metasploit.com/" target="_blank"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="42" height="42" alt="Metasploit"/></a>
 <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
 </p>
 
