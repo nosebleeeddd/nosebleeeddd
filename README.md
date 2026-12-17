@@ -3,7 +3,7 @@
 <h3 align="center">Cybersecurity enthusiast | Red Team | Malware Analysis | Embedded Hardware</h3>
 
 <p align="center">
-  Interested in offensive security, reverse engineering, Linux, and building custom embedded security hardware.
+  Offensive security, Reverse engineering, Linux, and Building custom embedded security hardware.
 </p>
 
 <br/>
