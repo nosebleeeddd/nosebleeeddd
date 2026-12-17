@@ -29,8 +29,8 @@
 
 <p align="left">
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
-<a href="https://www.wireshark.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wireshark/wireshark-original.svg" alt="Wireshark" width="40" height="40"/></a>
-<a href="https://ghidra-sre.org/" target="_blank"><img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Features/Base/src/main/resources/images/GhidraLogo256.png" alt="Ghidra" width="40" height="40"/></a>
+<a href="https://www.wireshark.org/" target="_blank"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/></a>
+<a href="https://ghidra-sre.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Ghidra_logo.svg" alt="Ghidra" width="42" height="42"/></a>
 <a href="https://x64dbg.com/" target="_blank"><img src="https://img.shields.io/badge/x64dbg-333333?style=for-the-badge" alt="x64dbg"/></a>
 <a href="https://www.metasploit.com/" target="_blank"><img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/></a>
 <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
@@ -41,7 +41,7 @@
 <p align="left">
 <a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/></a>
 <a href="https://www.arduino.cc/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40"/></a>
-<a href="https://platformio.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/platformio/platformio-original.svg" alt="PlatformIO" width="40" height="40"/></a>
+<a href="https://platformio.org/" target="_blank"><img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO"/></a>
 <a href="https://www.raspberrypi.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg" alt="Raspberry Pi" width="40" height="40"/></a>
 <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
 <a href="https://github.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/></a>
