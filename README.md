@@ -1,128 +1,98 @@
+# 👾 Nosebleeeddd
 
-### Cybersecurity Enthusiast | Malware Analysis | Reverse Engineering | Linux
+<h3 align="center">Cybersecurity enthusiast | Red Team | Malware Analysis | Embedded Hardware</h3>
 
-I'm an aspiring cybersecurity professional focused on understanding how systems work, how vulnerabilities are exploited, and how threats are detected and analyzed.
-
-I enjoy building isolated lab environments, reverse engineering software, experimenting with hardware, and documenting what I learn along the way.
-
----
-
-### `whoami`
-
-- 🔐 Studying cybersecurity, system administration, and network security.
-- 🦠 Learning static and dynamic malware analysis.
-- 🔬 Exploring reverse engineering, debugging, assembly, and binary analysis.
-- 🐧 Linux enthusiast and self-hosted lab enthusiast.
-- 🖥️ Building virtualized environments for security research.
-- 🛠️ Experimenting with ESP32, embedded systems, and custom electronics.
-- 🎯 Practicing with CTFs, VulnHub, and hands-on security labs.
-- 📚 Documenting technical research, projects, and writeups.
-
----
-
-### 🧰 Languages & Technologies
-
-**Programming Languages & Scripting**
-
-<p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=python,bash,c,cpp,js](https://skillicons.dev/icons?i=python,bash,c,cpp,js)" alt="Python Bash C C++ JavaScript" />
+<p align="center">
+  Interested in offensive security, reverse engineering, Linux, and building custom embedded security hardware.
 </p>
 
-**Web Development & Markup**
+<br/>
+
+### ⚙️ Languages & Technologies
 
 <p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" alt="HTML CSS" />
+<a href="https://go.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" height="40"/></a>
+<a href="https://en.cppreference.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
+<a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
+<a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+<a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+<a href="https://www.php.net/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/></a>
+<a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Bash_Logo_Colored.svg/1200px-Bash_Logo_Colored.svg.png" alt="Bash" width="40" height="40"/></a>
+<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank"><img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg" alt="PowerShell" width="40" height="40"/></a>
+<a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
+<a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
+<a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/></a>
 </p>
 
-**Configuration & Documentation**
+### 🛡️ Security & Reverse Engineering
 
 <p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=md,yaml](https://skillicons.dev/icons?i=md,yaml)" alt="Markdown YAML" />
+<a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
+<a href="https://www.wireshark.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wireshark/wireshark-original.svg" alt="Wireshark" width="40" height="40"/></a>
+<a href="https://ghidra-sre.org/" target="_blank"><img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Features/Base/src/main/resources/images/GhidraLogo256.png" alt="Ghidra" width="40" height="40"/></a>
+<a href="https://x64dbg.com/" target="_blank"><img src="https://img.shields.io/badge/x64dbg-333333?style=for-the-badge" alt="x64dbg"/></a>
+<a href="https://www.metasploit.com/" target="_blank"><img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" alt="Metasploit"/></a>
+<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
 </p>
 
-**Operating Systems & Infrastructure**
+### 🔌 Embedded Hardware & Development
 
 <p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=linux,debian,windows,docker,raspberrypi](https://skillicons.dev/icons?i=linux,debian,windows,docker,raspberrypi)" alt="Linux Debian Windows Docker Raspberry Pi" />
+<a href="https://www.espressif.com/en/products/socs/esp32" target="_blank"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/></a>
+<a href="https://www.arduino.cc/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" width="40" height="40"/></a>
+<a href="https://platformio.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/platformio/platformio-original.svg" alt="PlatformIO" width="40" height="40"/></a>
+<a href="https://www.raspberrypi.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg" alt="Raspberry Pi" width="40" height="40"/></a>
+<a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/></a>
+<a href="https://github.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/></a>
+<a href="https://www.vim.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="40" height="40"/></a>
 </p>
-
-**Development & Hardware**
-
-<p align="left">
-&#x20; <img src="[https://skillicons.dev/icons?i=arduino,git,github,vscode](https://skillicons.dev/icons?i=arduino,git,github,vscode)" alt="Arduino Git GitHub VS Code" />
-</p>
-
----
-
-### 🔬 Security Tools & Research
-
-<p align="left">
-&#x20; <a href="[https://www.kali.org/](https://www.kali.org/)"><img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)" alt="Kali Linux"/></a>
-&#x20; <a href="[https://www.wireshark.org/](https://www.wireshark.org/)"><img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)" alt="Wireshark"/></a>
-&#x20; <a href="[https://github.com/mandiant/flare-vm](https://github.com/mandiant/flare-vm)"><img src="[https://img.shields.io/badge/FLARE_VM-8B0000?style=for-the-badge](https://img.shields.io/badge/FLARE_VM-8B0000?style=for-the-badge)" alt="FLARE VM"/></a>
-&#x20; <a href="[https://github.com/x64dbg/x64dbg](https://github.com/x64dbg/x64dbg)"><img src="[https://img.shields.io/badge/x64dbg-333333?style=for-the-badge](https://img.shields.io/badge/x64dbg-333333?style=for-the-badge)" alt="x64dbg"/></a>
-&#x20; <a href="[https://hex-rays.com/ida-free](https://hex-rays.com/ida-free)"><img src="[https://img.shields.io/badge/IDA_Free-444444?style=for-the-badge](https://img.shields.io/badge/IDA_Free-444444?style=for-the-badge)" alt="IDA Free"/></a>
-&#x20; <a href="[https://www.vmware.com/](https://www.vmware.com/)"><img src="[https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)" alt="VMware"/></a>
-</p>
-
----
-
-### 🔬 Current Areas of Interest
-
-| Area                | Focus                                       |
-| ------------------- | ------------------------------------------- |
-| Malware Analysis    | Static & dynamic analysis                   |
-| Reverse Engineering | Debugging, assembly, binary analysis        |
-| Network Security    | Packet analysis, enumeration, networking    |
-| Blue Team           | Threat detection, incident response         |
-| Linux               | System administration, scripting, hardening |
-| Active Directory    | Windows domains, GPO, authentication        |
-| Hardware            | ESP32, embedded systems, custom devices     |
-| Penetration Testing | CTFs, privilege escalation, web security    |
-
----
-
-### 🧪 My Lab
-
-A collection of virtualized and physical systems used for experimentation, research, and learning.
-
-- **ThinkPad T480** — Linux workstation and virtualization host.
-- **HP Laptop** — Linux development and local computing environment.
-- **Raspberry Pi 3B** — Self-hosted documentation server and networking lab.
-- **VMware** — Isolated Windows, Kali Linux, and malware analysis environments.
-- **ESP32 Projects** — Custom embedded devices and electronics experiments.
-
----
-
-### 📂 Projects & Documentation
-
-I believe in documenting what I learn. Here you'll find projects, experiments, technical notes, and CTF writeups.
-
-- 🔎 Malware analysis and reverse engineering research.
-- 🏴 CTF and VulnHub walkthroughs.
-- 🐧 Linux automation and Bash scripting.
-- 🌐 Networking and infrastructure experiments.
-- 🔧 Custom hardware and embedded projects.
 
 ---
 
 ### 📊 GitHub Statistics
 
 <p align="center">
-&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api?username=nosebleeeddd&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=nosebleeeddd&show_icons=true&theme=github_dark&hide_border=true)" alt="GitHub Statistics"/>
-&#x20; <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd&layout=compact&theme=github_dark&hide_border=true)" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=nosebleeeddd&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+---
+
+### 🔬 Interests
+
+- Red Team Operations & Penetration Testing
+- Malware Analysis & Reverse Engineering
+- Binary Analysis & Debugging
+- Network Security & Enumeration
+- Linux & System Administration
+- ESP32 & Embedded Security Hardware
+- CTFs & Vulnerability Research
+
+---
+
+### ☕ Support My Work
+
+<p align="left">
+<a href="https://buymeacoffee.com/YOUR_USERNAME" target="_blank">
+<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"/>
+</a>
+</p>
+
+**₿ Monero Donations (XMR)**
+
+`82jFc3hwnqDeRsGgPbpz7YFSedAYmjpPBdvZ4hNDK6aUS45ND9zZzUgdutQxg7RP2xLyEk4Kf9LYvedHUZRUCrC6MkyoqeR`
 
 ---
 
 ### 🌐 Find Me
 
-<p align="left">   <a href="[https://github.com/nosebleeeddd](https://github.com/nosebleeeddd)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub"/>   </a>   <a href="[https://nosebleeeddd.github.io/website2/](https://nosebleeeddd.github.io/website2/)">     <img src="[https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white)" alt="Website"/>   </a> </p>
-
-**Nosebleeeddd Customs** — Custom electronics, repairs, modifications, and hardware projects.
-
----
+- **Website:** https://nosebleeeddd.github.io/website2/
+- **GitHub:** https://github.com/nosebleeeddd
 
 <p align="center">
-&#x20; <i>"Understand the system. Understand the vulnerability. Understand the threat."</i>
+  <i>Build. Break. Analyze. Improve.</i>
 </p>
