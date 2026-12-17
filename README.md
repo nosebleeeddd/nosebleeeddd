@@ -75,7 +75,7 @@ I enjoy building isolated lab environments, reverse engineering software, experi
 | Malware Analysis | Static & dynamic analysis |
 | Reverse Engineering | Debugging, assembly, binary analysis |
 | Network Security | Packet analysis, enumeration, networking |
-| Blue Team | Threat detection, incident response |
+| Purple Team | Offense and Defensive Best Practices |
 | Linux | System administration, scripting, hardening |
 | Active Directory | Windows domains, GPO, authentication |
 | Hardware | ESP32, embedded systems, custom devices |
