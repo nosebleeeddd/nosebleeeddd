@@ -1,7 +1,6 @@
-<!--
 # 👾 Hey, I'm Nosebleeeddd
--->
-### Cybersecurity Enthusiast | Malware Analysis | Linux | Homelabbing
+
+### Cybersecurity Enthusiast | Malware Analysis | Reverse Engineering | Linux
 
 I'm an aspiring cybersecurity professional focused on understanding how systems work, how vulnerabilities are exploited, and how threats are detected and analyzed.
 
@@ -13,7 +12,7 @@ I enjoy building isolated lab environments, reverse engineering software, experi
 
 - 🔐 Studying cybersecurity, system administration, and network security.
 - 🦠 Learning static and dynamic malware analysis.
-- 🔬 Exploring reverse engineering, debugging, and binary analysis.
+- 🔬 Exploring reverse engineering, debugging, assembly, and binary analysis.
 - 🐧 Linux enthusiast and self-hosted lab enthusiast.
 - 🖥️ Building virtualized environments for security research.
 - 🛠️ Experimenting with ESP32, embedded systems, and custom electronics.
@@ -22,47 +21,65 @@ I enjoy building isolated lab environments, reverse engineering software, experi
 
 ---
 
-### 🧰 Technologies & Tools
+### 🧰 Languages & Technologies
 
-**Operating Systems & Virtualization**
+**Programming Languages & Scripting**
 
-\<p>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg)" width="40" height="40" alt="Linux"/>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg)" width="40" height="40" alt="Debian"/>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg)" width="40" height="40" alt="Windows"/>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)" width="40" height="40" alt="Docker"/>
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash,c,cpp,js" alt="Python Bash C C++ JavaScript" />
+</p>
 
-**Security & Research**
+**Web Development & Markup**
 
-\<p>
-\<img src="[https://www.kali.org/images/kali-logo.svg](https://www.kali.org/images/kali-logo.svg)" width="40" height="40" alt="Kali Linux"/>
-\<img src="[https://www.wireshark.org/assets/icons/wireshark-fin.png](https://www.wireshark.org/assets/icons/wireshark-fin.png)" width="40" height="40" alt="Wireshark"/>
-\<img src="[https://raw.githubusercontent.com/mandiant/flare-vm/main/flare-vm.png](https://raw.githubusercontent.com/mandiant/flare-vm/main/flare-vm.png)" width="40" height="40" alt="FLARE VM"/>
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" alt="HTML CSS" />
+</p>
 
-**Programming & Scripting**
+**Configuration & Documentation**
 
-\<p> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="40" height="40" alt="Python"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg)" width="40" height="40" alt="Bash"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)" width="40" height="40" alt="C"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="40" height="40" alt="C++"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="40" height="40" alt="JavaScript"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=md,yaml" alt="Markdown YAML" />
+</p>
 
-**Hardware & Development**
+**Operating Systems & Infrastructure**
 
-\<p> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg)" width="40" height="40" alt="Arduino"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="40" height="40" alt="Git"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="40" height="40" alt="GitHub"/> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,raspberrypi" alt="Linux Debian Windows Docker Raspberry Pi" />
+</p>
+
+**Development & Hardware**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode" alt="Arduino Git GitHub VS Code" />
+</p>
+
+---
+
+### 🔬 Security Tools & Research
+
+<p align="left">
+  <a href="https://www.kali.org/"><img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/></a>
+  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/></a>
+  <a href="https://github.com/mandiant/flare-vm"><img src="https://img.shields.io/badge/FLARE_VM-8B0000?style=for-the-badge" alt="FLARE VM"/></a>
+  <a href="https://github.com/x64dbg/x64dbg"><img src="https://img.shields.io/badge/x64dbg-333333?style=for-the-badge" alt="x64dbg"/></a>
+  <a href="https://hex-rays.com/ida-free"><img src="https://img.shields.io/badge/IDA_Free-444444?style=for-the-badge" alt="IDA Free"/></a>
+  <a href="https://www.vmware.com/"><img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/></a>
+</p>
 
 ---
 
 ### 🔬 Current Areas of Interest
 
-| Area                | Focus                                       |
-| ------------------- | ------------------------------------------- |
-| Malware Analysis    | Static & dynamic analysis                   |
-| Reverse Engineering | Debugging, assembly, binary analysis        |
-| Network Security    | Packet analysis, enumeration, networking    |
-| Blue Team           | Threat detection, incident response         |
-| Linux               | System administration, scripting, hardening |
-| Active Directory    | Windows domains, GPO, authentication        |
-| Hardware            | ESP32, embedded systems, custom devices     |
-| Penetration Testing | CTFs, privilege escalation, web security    |
+| Area | Focus |
+|---|---|
+| Malware Analysis | Static & dynamic analysis |
+| Reverse Engineering | Debugging, assembly, binary analysis |
+| Network Security | Packet analysis, enumeration, networking |
+| Blue Team | Threat detection, incident response |
+| Linux | System administration, scripting, hardening |
+| Active Directory | Windows domains, GPO, authentication |
+| Hardware | ESP32, embedded systems, custom devices |
+| Penetration Testing | CTFs, privilege escalation, web security |
 
 ---
 
@@ -92,37 +109,28 @@ I believe in documenting what I learn. Here you'll find projects, experiments, t
 
 ### 📊 GitHub Statistics
 
-\<p>
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=nosebleeeddd&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=nosebleeeddd\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" alt="GitHub Statistics"/>
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nosebleeeddd&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nosebleeeddd&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
 ### 🌐 Find Me
 
-- 🖥️ Website: [https://nosebleeeddd.github.io/website2/](https://nosebleeeddd.github.io/website2/)
-- 🐙 GitHub: [https://github.com/nosebleeeddd](https://github.com/nosebleeeddd)
-- 🔧 Custom Electronics: Nosebleeeddd Customs
+<p align="left">
+  <a href="https://github.com/nosebleeeddd">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://nosebleeeddd.github.io/website2/">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Website"/>
+  </a>
+</p>
+
+**Nosebleeeddd Customs** — Custom electronics, repairs, modifications, and hardware projects.
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Understand the system. Understand the vulnerability. Understand the threat."\</i>
-\</p>
-
-
-<!--
-**nosebleeeddd/nosebleeeddd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>"Understand the system. Understand the vulnerability. Understand the threat."</i>
+</p>
