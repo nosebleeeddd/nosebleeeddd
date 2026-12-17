@@ -85,15 +85,12 @@
 
 **₿ Monero Donations (XMR)**
 
-`82jFc3hwnqDeRsGgPbpz7YFSedAYmjpPBdvZ4hNDK6aUS45ND9zZzUgdutQxg7RP2xLyEk4Kf9LYvedHUZRUCrC6MkyoqeR`
+`43M4qqEpt5oa84SAYWrcSQctsNVRVrivZSyQUPFnUFAAZywBKBtfh8ZRR5xdaSfMzhce2mcJYtG2JgEcJ41wfBta5oHcEDk`
 
 ---
 
 ### 🌐 Find Me
 
-- **Website:** https://nosebleeeddd.github.io/website2/
+- **Website:** https://nosebleeeddd.github.io/website/
 - **GitHub:** https://github.com/nosebleeeddd
 
-<p align="center">
-  <i>Build. Break. Analyze. Improve.</i>
-</p>
