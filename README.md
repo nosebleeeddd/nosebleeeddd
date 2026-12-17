@@ -88,7 +88,7 @@ I enjoy building isolated lab environments, reverse engineering software, experi
 A collection of virtualized and physical systems used for experimentation, research, and learning.
 
 - **ThinkPad T480** — Linux workstation and virtualization host.
-- **HP Laptop** — Linux development and local computing environment.
+- **HP Victus Laptop** — Linux development and local computing environment.
 - **Raspberry Pi 3B** — Self-hosted documentation server and networking lab.
 - **VMware** — Isolated Windows, Kali Linux, and malware analysis environments.
 - **ESP32 Projects** — Custom embedded devices and electronics experiments.
@@ -134,3 +134,27 @@ Here you'll find projects, experiments, technical notes, and CTF writeups.
 <p align="center">
   <i>"Understand the system. Understand the vulnerability. Understand the threat."</i>
 </p>
+
+
+---
+
+### ☕ Support My Work
+
+If you enjoy my projects, research, writeups, or hardware experiments, consider supporting my work. Donations help fund future projects, lab equipment, and cybersecurity research.
+
+\<p align="left">   \<a href="[https://buymeacoffee.com/YOUR_USERNAME](https://buymeacoffee.com/YOUR_USERNAME)">     \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" height="50" alt="Buy Me a Coffee"/>   \</a> \</p>
+
+**₿ Cryptocurrency Donations**
+
+| Cryptocurrency | Address            |
+| -------------- | ------------------ |
+| Monero (XMR)   | `YOUR_XMR_ADDRESS` |
+| Bitcoin (BTC)  | `YOUR_BTC_ADDRESS` |
+| Ethereum (ETH) | `YOUR_ETH_ADDRESS` |
+
+\<p align="center">
+&#x20; \<i>Thanks for supporting independent research and development!\</i>
+\</p>
+
+---
+
