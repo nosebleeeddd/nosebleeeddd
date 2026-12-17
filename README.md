@@ -49,7 +49,7 @@
 </p>
 
 ---
-
+<!--
 ### 📊 GitHub Statistics
 
 <p align="center">
@@ -61,6 +61,7 @@
 </p>
 
 ---
+-->
 
 ### 🔬 Interests
 
