@@ -1,73 +1,34 @@
 # 👾 Nosebleeeddd
 
-\<p align="center">
-&#x20; \<b>Cybersecurity | Red Team | Reverse Engineering | Embedded Hardware\</b>
-\</p>
+<p align="center">
+  <b>Cybersecurity | Red Team | Reverse Engineering | Embedded Hardware</b>
+</p>
 
-Interested in offensive security, malware analysis, reverse engineering, Linux, and custom embedded hardware. Building tools, experimenting in lab environments, and documenting my research.
-
----
-
-### ⚙️ Technologies & Tools
-
-**Languages**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=go,c,java,js,python,bash,powershell,html,css,tailwind](https://skillicons.dev/icons?i=go,c,java,js,python,bash,powershell,html,css,tailwind)" alt="Languages and technologies"/> \</p>
-
-**Security & Reverse Engineering**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Ghidra-CC0000?style=for-the-badge](https://img.shields.io/badge/Ghidra-CC0000?style=for-the-badge)" alt="Ghidra"/>
-&#x20; \<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)" alt="Kali Linux"/>
-&#x20; \<img src="[https://img.shields.io/badge/x64dbg-333333?style=for-the-badge](https://img.shields.io/badge/x64dbg-333333?style=for-the-badge)" alt="x64dbg"/>
-&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" alt="Wireshark"/>
-\</p>
-
-**Embedded Hardware & Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=arduino,platformio,raspberrypi,git,github,vim](https://skillicons.dev/icons?i=arduino,platformio,raspberrypi,git,github,vim)" alt="Arduino PlatformIO Raspberry Pi Git GitHub Vim"/>
-\</p>
+<p align="center">
+  Building tools, researching vulnerabilities, analyzing malware, and experimenting with custom hardware.
+</p>
 
 ---
 
-### 🔬 Interests
+### ⚙️ Languages & Technologies
 
-- Red Team Operations & Penetration Testing
-- Malware Analysis & Reverse Engineering
-- Binary Analysis & Debugging
-- Network Security & Enumeration
-- Linux & System Administration
-- ESP32 & Embedded Security Hardware
-- CTFs & Vulnerability Research
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+</p>
 
----
+### 🛡️ Security & Reverse Engineering
 
-### ☕ Support My Work
-
-If you enjoy my projects, tools, and research, consider supporting future development and hardware experiments.
-
-\<p align="left">
-&#x20; \<a href="[https://buymeacoffee.com/YOUR_USERNAME](https://buymeacoffee.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)" height="45" alt="Buy Me a Coffee"/>
-&#x20; \</a>
-\</p>
-
-**₿ Crypto Donations**
-
-| Currency | Address                                                                                           |
-| -------- | ------------------------------------------------------------------------------------------------- |
-| XMR      | `deez_nutz` |
-| BTC      | `YOUR_BTC_ADDRESS`                                                                                |
-| ETH      | `YOUR_ETH_ADDRESS`                                                                                |
-
----
-
-### 🌐 Links
-
-- **Website:** [https://nosebleeeddd.github.io/website/](https://nosebleeeddd.github.io/website/)
-- **Projects:** Nosebleeeddd Customs
-
-\<p align="center">
-&#x20; \<i>Build. Break. Analyze. Improve.\</i>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Ghidra-CC0000?style=for-the-badge" alt="Ghidra"/>
+  <img src="https://img.shields.io/badge/x64dbg-333333?style=for-the-badge" alt="x64dbg"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wi
