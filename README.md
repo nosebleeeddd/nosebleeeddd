@@ -97,7 +97,7 @@ A collection of virtualized and physical systems used for experimentation, resea
 
 ### 📂 Projects & Documentation
 
-I believe in documenting what I learn. Here you'll find projects, experiments, technical notes, and CTF writeups.
+Here you'll find projects, experiments, technical notes, and CTF writeups.
 
 - 🔎 Malware analysis and reverse engineering research.
 - 🏴 CTF and VulnHub walkthroughs.
@@ -122,7 +122,7 @@ I believe in documenting what I learn. Here you'll find projects, experiments, t
   <a href="https://github.com/nosebleeeddd">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://nosebleeeddd.github.io/website2/">
+  <a href="https://nosebleeeddd.github.io/website/">
     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Website"/>
   </a>
 </p>
