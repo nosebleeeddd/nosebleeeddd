@@ -78,7 +78,7 @@
 ### ☕ Support My Work
 
 <p align="left">
-<a href="https://buymeacoffee.com/YOUR_USERNAME" target="_blank">
+<a href="https://buymeacoffee.com/nosebleeeddd" target="_blank">
 <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"/>
 </a>
 </p>
