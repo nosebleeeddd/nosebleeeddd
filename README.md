@@ -1,6 +1,6 @@
 <h1 align="center">👾 👾 👾</h1>
 
-<h3 align="center">Ethical Hacker | Pentesting | Malware Analysis | Embedded Hardware</h3>
+<h3 align="center">Pentesting | Malware Analysis | Embedded Hardware</h3>
 
 <p align="center">
   Offensive security, Reverse engineering, Pentesting, and Building custom embedded security hardware.
