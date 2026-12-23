@@ -34,7 +34,7 @@
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
 <a href="https://nmap.org/" target="_blank"><img src="https://nmap.org/images/nmap-logo-256x256.png" width="42" height="42" alt="Nmap"/></a>
 <a href="https://www.wireshark.org/" target="_blank"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" height="42" alt="Wireshark"/></a>
-<a href="https://github.com/SpecterOps/BloodHound" target="_blank"><img src="https://raw.githubusercontent.com/SpecterOps/BloodHound/main/packages/javascript/src/assets/bloodhound-logo.svg" width="42" height="42" alt="BloodHound"/></a>
+<a href="https://github.com/SpecterOps/BloodHound" target="_blank"><img src="https://raw.githubusercontent.com/SpecterOps/BloodHound/main/cmd/ui/public/img/logo-red-transparent-logo-only.svg" width="42" height="42" alt="BloodHound"/></a>
 <a href="https://github.com/fortra/impacket" target="_blank"><img src="https://cdn.simpleicons.org/python/3776AB" width="42" height="42" alt="Impacket"/></a>
 <a href="https://ghidra-sre.org/" target="_blank"><img src="https://github.com/NationalSecurityAgency/ghidra/raw/refs/heads/master/GhidraDocs/images/GHIDRA_1.png" alt="Ghidra" width="42" height="42"/></a>
 <a href="https://x64dbg.com/" target="_blank"><img src="https://github.com/x64dbg/x64dbg/raw/development/src/bug_black.png" width="42" height="42" alt="x64dbg"/></a>
