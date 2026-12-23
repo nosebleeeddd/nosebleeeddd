@@ -32,7 +32,7 @@
 
 <p align="left">
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
-<a href="https://nmap.org/" target="_blank"><img src="https://cdn.simpleicons.org/nmap/FFFFFF" width="42" height="42" alt="Nmap"/></a>
+<a href="https://nmap.org/" target="_blank"><img src="https://nmap.org/images/nmap-logo-256x256.png" width="42" height="42" alt="Nmap"/></a>
 <a href="https://www.wireshark.org/" target="_blank"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" height="42" alt="Wireshark"/></a>
 <a href="https://github.com/SpecterOps/BloodHound" target="_blank"><img src="https://raw.githubusercontent.com/SpecterOps/BloodHound/main/packages/javascript/src/assets/bloodhound-logo.svg" width="42" height="42" alt="BloodHound"/></a>
 <a href="https://github.com/fortra/impacket" target="_blank"><img src="https://cdn.simpleicons.org/python/3776AB" width="42" height="42" alt="Impacket"/></a>
