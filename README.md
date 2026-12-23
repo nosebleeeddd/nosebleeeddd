@@ -12,6 +12,7 @@
 
 <p align="left">
 <a href="https://en.cppreference.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://cdn.simpleicons.org/csharp/512BD4" width="42" height="42" alt="C#"/></a>
 <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
 <a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
@@ -23,13 +24,18 @@
 <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
 <a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/></a>
+<a href="https://aws.amazon.com/" target="_blank"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="42" height="42" alt="AWS"/></a>
+<a href="https://azure.microsoft.com/" target="_blank"><img src="https://cdn.simpleicons.org/microsoftazure/0078D4" width="42" height="42" alt="Azure"/></a>
 </p>
 
 ### 🛡️ Security & Reverse Engineering
 
 <p align="left">
 <a href="https://www.kali.org/" target="_blank"><img src="https://www.kali.org/images/kali-logo.svg" alt="Kali Linux" width="40" height="40"/></a>
+<a href="https://nmap.org/" target="_blank"><img src="https://cdn.simpleicons.org/nmap/FFFFFF" width="42" height="42" alt="Nmap"/></a>
 <a href="https://www.wireshark.org/" target="_blank"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="42" height="42" alt="Wireshark"/></a>
+<a href="https://bloodhound.specterops.io/" target="_blank"><img src="https://cdn.simpleicons.org/neo4j/4581C3" width="42" height="42" alt="BloodHound"/></a>
+<a href="https://github.com/fortra/impacket" target="_blank"><img src="https://cdn.simpleicons.org/python/3776AB" width="42" height="42" alt="Impacket"/></a>
 <a href="https://ghidra-sre.org/" target="_blank"><img src="https://github.com/NationalSecurityAgency/ghidra/raw/refs/heads/master/GhidraDocs/images/GHIDRA_1.png" alt="Ghidra" width="42" height="42"/></a>
 <a href="https://x64dbg.com/" target="_blank"><img src="https://github.com/x64dbg/x64dbg/raw/development/src/bug_black.png" width="42" height="42" alt="x64dbg"/></a>
 <a href="https://www.metasploit.com/" target="_blank"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="42" height="42" alt="Metasploit"/></a>
